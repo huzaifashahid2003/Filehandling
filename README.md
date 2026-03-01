@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # File Handling Project (Python)
 
 This project is a simple **command-line (terminal) program** for basic file handling.
@@ -36,3 +37,7 @@ After selecting a file, it shows another menu:
 - You type the file name to delete.
 - The file is removed from disk.
 
+=======
+# Filehandling
+A simple application for performing file read, write, and management operations
+>>>>>>> 4f9472a95dfa3dfb6a71614a1cd46ae57a9529a9
